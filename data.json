@@ -1,0 +1,23 @@
+{
+ "goal": 30,
+ "days": {},
+ "now": [
+  {
+   "track": "Great Books",
+   "author": "Sophocles",
+   "title": "Antigone"
+  },
+  {
+   "track": "Novel",
+   "author": "Proust",
+   "title": "Swann’s Way"
+  },
+  {
+   "track": "Poetry",
+   "author": "Мандельштам",
+   "title": "Камень"
+  }
+ ],
+ "finished": {},
+ "shelf": []
+}
