@@ -4,16 +4,19 @@
  "now": [
   {
    "track": "Great Books",
+   "id": "antigone",
    "author": "Sophocles",
    "title": "Antigone"
   },
   {
    "track": "Novel",
+   "id": "swanns-way",
    "author": "Proust",
    "title": "Swann’s Way"
   },
   {
    "track": "Poetry",
+   "id": "mandelstam",
    "author": "Мандельштам",
    "title": "Камень"
   }
